@@ -1,0 +1,46 @@
+chessmen: chess review - review your chess games with Stockfish 18, right on your own computer
+==============================================================================================
+
+HOW TO START (Windows)
+1. Right-click the zip file and choose "Extract All...", then open the extracted folder.
+   (Don't run it from inside the zip - it won't work.)
+2. Double-click "Start chessmen.bat".
+   - If Windows shows "Windows protected your PC", click "More info" -> "Run anyway".
+   - If Windows Firewall asks about network access, you can click Cancel - it only
+     needs to talk to your own computer.
+3. Your web browser opens with the tool. Keep the black window open while you use it;
+   close it when you're done.
+
+No installation needed. Python is used if you have it, otherwise it runs with the
+PowerShell that's built into Windows.
+
+HOW TO USE
+- Chess.com / Lichess tab: type a username, click "Find games", click a game.
+- PGN / File tab: paste a PGN, open a .pgn file, or drag a .pgn file onto the page.
+- After the analysis: "Start Review", then use the arrow keys (or click moves).
+- You can play your own moves on the board to try other lines; the engine analyses them.
+- Keys: arrows = step, Home/End = start/end, F = flip board, M = sound on/off,
+  N = next mistake (Shift+N = previous), R = retry the mistake on the board.
+- Retry: on any inaccuracy, mistake or blunder, click "Retry" (or press R) to go back
+  and find a better move yourself. The engine checks the move you play.
+
+OPENING TRAINER (the "Trainer" button at the top)
+- It turns the opening mistakes from YOUR games into flashcards: you see the position
+  and have to find the better move. Cards come back on a spaced-repetition schedule
+  (like Anki): after 1 and 10 minutes, then 1 day, then longer and longer gaps.
+- To fill it: on the Chess.com or Lichess tab, find your games and click "Yes, that's me"
+  (looking up someone else's games doesn't change who "you" are). Then in the trainer
+  click "Scan my recent games". Games you review are also added automatically.
+- New cards start at up to 10 a day, worst errors first, so a big scan doesn't all land
+  on one day. A card you miss comes back before the end of the same session.
+- Inaccuracies are the smallest errors. To train only mistakes and blunders, untick
+  "Train inaccuracies too" above your list of cards (the cards are kept, just skipped).
+- A green number on the Trainer button shows how many cards are due.
+- Your cards are saved in your browser, so use the same browser each time.
+- To keep a backup, or to move your cards to another browser (or between the Chrome
+  extension and Start chessmen.bat), click "Export cards" at the bottom of the
+  trainer, then "Import cards" in the other one (or drop the .json file on the page).
+
+Mac / Linux: open a terminal in this folder and run:  python3 serve.py
+
+Publishing the Chrome extension on the Chrome Web Store: see PUBLISHING.md.
