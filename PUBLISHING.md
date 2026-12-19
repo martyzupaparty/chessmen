@@ -4,7 +4,7 @@
 
 | File | What it's for |
 |---|---|
-| `dist\chess-review-1.4.0.zip` | The file you upload. Make it again after any change with `build-extension.ps1` (below). |
+| `dist\chess-review-1.4.1.zip` | The file you upload. Make it again after any change with `build-extension.ps1` (below). |
 | `dist\chess-review\` | The same files unzipped, to try the store version in your own Chrome first. |
 | `store-assets\` | Store icon (128×128), three screenshots (1280×800) and the small promo tile (440×280). |
 | `PRIVACY.md` | The privacy policy. The store needs it at a public web address (step 1). |
@@ -26,13 +26,13 @@ powershell -ExecutionPolicy Bypass -File build-extension.ps1
    - Accept the developer agreement and pay the one-time registration fee; the page shows the amount.
    - Under *Account*, set the publisher name and a contact email, and verify that email. This contact email is shown on your store page.
    - If it asks whether you are a *trader*: a free extension you make no money from is usually *non-trader*.
-4. **Add the extension:** *Items → New item*, then upload `dist\chess-review-1.4.0.zip`.
+4. **Add the extension:** *Items → New item*, then upload `dist\chess-review-1.4.1.zip`.
 5. **Store listing tab:** fill it in with the text below, and upload the files in `store-assets\`.
 6. **Privacy tab:** use the answers below.
 7. **Distribution tab:** *Free*. Set visibility to *Public*, or *Unlisted* if you want to share the link with a few people first. Choose all regions.
 8. **Submit for review.** You'll get an email when it's approved or if the reviewers have questions.
 
-**Updating later:** raise `"version"` in `manifest.json` (for example to 1.4.1), run the build again, then on the item's *Package* page upload the new zip and submit it.
+**Updating later:** raise `"version"` in `manifest.json` (for example to 1.4.2), run the build again, then on the item's *Package* page upload the new zip and submit it.
 
 ## Before you submit
 

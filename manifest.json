@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "chessmen: chess review",
   "short_name": "chessmen",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "description": "Review your chess games with Stockfish 18, right in your browser.",
   "minimum_chrome_version": "116",
   "icons": {
