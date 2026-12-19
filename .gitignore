@@ -1,0 +1,13 @@
+# Built from the source by build-extension.ps1
+dist/
+
+# Copy of the source for uploading to GitHub by hand
+github-upload/
+
+# Personal Claude Code settings
+.claude/settings.local.json
+
+# Python and Windows clutter
+__pycache__/
+Thumbs.db
+desktop.ini

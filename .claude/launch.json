@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "chess-review",
+      "runtimeExecutable": "py",
+      "runtimeArgs": ["-3", "serve.py", "8643", "--no-browser"],
+      "port": 8643,
+      "autoPort": false
+    }
+  ]
+}

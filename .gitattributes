@@ -1,0 +1,2 @@
+# Keep text files with LF line endings, as they are now; images and the .wasm stay binary
+* text=auto eol=lf

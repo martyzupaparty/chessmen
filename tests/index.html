@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>chessmen: tests</title>
+<style>
+  body { font: 14px/1.5 system-ui, sans-serif; background: #1b1e25; color: #e8e6f1; margin: 0; padding: 24px 32px; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  #sum { margin-bottom: 16px; font-weight: 600; }
+  .ok { color: #2fc483; } .bad { color: #e2444a; }
+  h2 { font-size: 15px; margin: 18px 0 4px; color: #9184f8; }
+  ul { margin: 0; padding-left: 20px; }
+  pre { margin: 2px 0 6px; white-space: pre-wrap; color: #e3b93f; font-size: 12px; }
+</style>
+</head>
+<body>
+<h1>chessmen tests</h1>
+<p>Tests for the parts of chessmen that don't need the page or the engine: reading PGNs and chess.com games, grading moves, and the trainer's cards and schedule. Open this page through the local server (Start chessmen.bat), at <code>/tests/</code>.</p>
+<div id="sum">Running…</div>
+<div id="out"></div>
+<script type="module" src="tests.js"></script>
+</body>
+</html>
